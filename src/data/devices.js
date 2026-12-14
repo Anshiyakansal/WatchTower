@@ -1,0 +1,28 @@
+export const initialDevices = [
+  { id: 'DEV-001', name: 'Front Gate Camera', type: 'Smart camera', ip: '192.168.1.12', status: 'Online', cpu: 38, memory: 62, lastSeen: 'Just now', risk: 78, location: 'North entrance', icon: 'camera' },
+  { id: 'DEV-002', name: 'Living Room Sensor', type: 'Temperature sensor', ip: '192.168.1.18', status: 'Online', cpu: 16, memory: 41, lastSeen: 'Just now', risk: 12, location: 'Living room', icon: 'sensor' },
+  { id: 'DEV-003', name: 'Main Entry Lock', type: 'Smart door lock', ip: '192.168.1.23', status: 'Online', cpu: 22, memory: 53, lastSeen: '1 min ago', risk: 31, location: 'Main entrance', icon: 'lock' },
+  { id: 'DEV-004', name: 'Core Gateway', type: 'IoT gateway', ip: '192.168.1.1', status: 'Online', cpu: 64, memory: 71, lastSeen: 'Just now', risk: 46, location: 'Network closet', icon: 'gateway' },
+  { id: 'DEV-005', name: 'Backyard Camera', type: 'Smart camera', ip: '192.168.1.34', status: 'At risk', cpu: 82, memory: 78, lastSeen: 'Just now', risk: 91, location: 'Backyard', icon: 'camera' },
+  { id: 'DEV-006', name: 'Nursery Sensor', type: 'Temperature sensor', ip: '192.168.1.42', status: 'Online', cpu: 12, memory: 38, lastSeen: '2 min ago', risk: 8, location: 'Nursery', icon: 'sensor' },
+  { id: 'DEV-007', name: 'Garage Lock', type: 'Smart door lock', ip: '192.168.1.56', status: 'Offline', cpu: 0, memory: 35, lastSeen: '18 min ago', risk: 54, location: 'Garage', icon: 'lock' },
+  { id: 'DEV-008', name: 'Studio Camera', type: 'Smart camera', ip: '192.168.1.67', status: 'Online', cpu: 44, memory: 58, lastSeen: 'Just now', risk: 22, location: 'Studio', icon: 'camera' },
+  { id: 'DEV-009', name: 'Weather Station', type: 'Temperature sensor', ip: '192.168.1.74', status: 'Online', cpu: 19, memory: 47, lastSeen: '3 min ago', risk: 17, location: 'Rooftop', icon: 'sensor' },
+  { id: 'DEV-010', name: 'Guest Network Hub', type: 'IoT gateway', ip: '192.168.1.88', status: 'At risk', cpu: 72, memory: 83, lastSeen: 'Just now', risk: 68, location: 'Utility room', icon: 'gateway' },
+  { id: 'DEV-011', name: 'Patio Lock', type: 'Smart door lock', ip: '192.168.1.93', status: 'Online', cpu: 26, memory: 49, lastSeen: '1 min ago', risk: 14, location: 'Patio', icon: 'lock' },
+  { id: 'DEV-012', name: 'Driveway Camera', type: 'Smart camera', ip: '192.168.1.105', status: 'Online', cpu: 33, memory: 61, lastSeen: 'Just now', risk: 29, location: 'Driveway', icon: 'camera' },
+  { id: 'DEV-013', name: 'Kitchen Sensor', type: 'Temperature sensor', ip: '192.168.1.111', status: 'Online', cpu: 15, memory: 43, lastSeen: 'Just now', risk: 11, location: 'Kitchen', icon: 'sensor' },
+  { id: 'DEV-014', name: 'Side Entrance Lock', type: 'Smart door lock', ip: '192.168.1.119', status: 'Online', cpu: 21, memory: 48, lastSeen: '2 min ago', risk: 19, location: 'Side entrance', icon: 'lock' },
+  { id: 'DEV-015', name: 'Office Camera', type: 'Smart camera', ip: '192.168.1.124', status: 'Online', cpu: 41, memory: 57, lastSeen: 'Just now', risk: 24, location: 'Home office', icon: 'camera' },
+  { id: 'DEV-016', name: 'Basement Sensor', type: 'Temperature sensor', ip: '192.168.1.132', status: 'Online', cpu: 11, memory: 39, lastSeen: '4 min ago', risk: 13, location: 'Basement', icon: 'sensor' },
+  { id: 'DEV-017', name: 'Security Gateway', type: 'IoT gateway', ip: '192.168.1.139', status: 'Online', cpu: 49, memory: 65, lastSeen: 'Just now', risk: 34, location: 'Network closet', icon: 'gateway' },
+  { id: 'DEV-018', name: 'Guest Room Sensor', type: 'Temperature sensor', ip: '192.168.1.146', status: 'Online', cpu: 18, memory: 45, lastSeen: '1 min ago', risk: 9, location: 'Guest room', icon: 'sensor' },
+  { id: 'DEV-019', name: 'Poolside Camera', type: 'Smart camera', ip: '192.168.1.153', status: 'Online', cpu: 36, memory: 60, lastSeen: 'Just now', risk: 27, location: 'Poolside', icon: 'camera' },
+  { id: 'DEV-020', name: 'Workshop Sensor', type: 'Temperature sensor', ip: '192.168.1.161', status: 'Online', cpu: 13, memory: 42, lastSeen: '2 min ago', risk: 16, location: 'Workshop', icon: 'sensor' },
+  { id: 'DEV-021', name: 'Front Hall Lock', type: 'Smart door lock', ip: '192.168.1.168', status: 'Online', cpu: 23, memory: 51, lastSeen: 'Just now', risk: 18, location: 'Front hall', icon: 'lock' },
+  { id: 'DEV-022', name: 'Garden Gateway', type: 'IoT gateway', ip: '192.168.1.177', status: 'Online', cpu: 42, memory: 59, lastSeen: '3 min ago', risk: 25, location: 'Garden shed', icon: 'gateway' },
+  { id: 'DEV-023', name: 'Nursery Camera', type: 'Smart camera', ip: '192.168.1.183', status: 'Online', cpu: 31, memory: 56, lastSeen: 'Just now', risk: 21, location: 'Nursery', icon: 'camera' },
+  { id: 'DEV-024', name: 'Attic Sensor', type: 'Temperature sensor', ip: '192.168.1.191', status: 'Online', cpu: 17, memory: 46, lastSeen: '5 min ago', risk: 15, location: 'Attic', icon: 'sensor' },
+]
+
+export const deviceTypes = ['All types', 'Smart camera', 'Temperature sensor', 'Smart door lock', 'IoT gateway']
